@@ -11,7 +11,7 @@
 <h1 align="center">Hi, I'm Ayush Chaurasiya 👋</h1>
 
 <h3 align="center">
-  Full Stack Developer · MERN Stack · Next.js · AI Integration Enthusiast
+  Full Stack Developer · MERN Stack · Next.js · Generative AI &amp; RAG
 </h3>
 
 <p align="center">
@@ -26,12 +26,25 @@
 
 ## 💫 About Me
 
+- 🎓 **B.Tech in Computer Science &amp; Engineering (2026)** — Maharishi University of Information Technology, Lucknow
+- 💼 Open to **entry-level Full Stack / MERN / Software Engineer** roles (Noida · Gurugram · Delhi NCR)
 - 🔭 Building full-stack **MERN & Next.js applications**
 - 🤖 Exploring **AI-powered products & intelligent automation**
 - 🌱 Learning **System Design, Cloud, DevOps & Advanced Backend Development**
 - 👯 Open to **Open Source, Full Stack, AI & SaaS collaborations**
 - 💬 Ask me about **React.js, Next.js, Node.js, Express.js, MongoDB, REST APIs, Authentication & AI Integration**
 - ⚡ **Code. Learn. Build. Repeat.**
+
+---
+
+## 💼 Experience
+
+| Role | Company | Duration |
+|------|---------|----------|
+| AI/ML Intern | HCLTech (On-site) | Jul 2026 |
+| SDE Intern | UrsTech Solution (Remote) | Apr 2026 – Jun 2026 |
+| Full Stack MERN Intern | Infoseek Software Systems (Part-time) | Jul 2025 – Aug 2025 |
+| Tech Intern | Feeding Trends (Remote) | Jun 2025 – Aug 2025 |
 
 ---
 
@@ -75,7 +88,7 @@
 
 ### 🤖 AI & Integrations
 
-**OpenAI API · Google Gemini API · Hugging Face · Google OAuth 2.0 · Google Analytics**
+**LangChain · ChromaDB · RAG · LLMs · FastAPI · Python · YOLOv8 · OpenCV · MediaPipe · OpenAI API · Google Gemini API · Hugging Face · Google OAuth 2.0**
 
 ### 🛠️ Tools & Platforms
 
@@ -89,11 +102,33 @@
 
 ## 🚀 Featured Projects
 
+### 🚆 SAARTHI — AI Station Navigation &amp; Passenger Assistance
+
+AI-powered railway passenger assistance system combining Retrieval-Augmented Generation (RAG), computer vision crowd monitoring, multilingual voice interaction and 3D station navigation.
+
+**Tech:** `React.js` `Node.js` `FastAPI` `MongoDB` `LangChain` `ChromaDB` `YOLOv8` `CSRNet` `Three.js`
+
+🔗 [Live Demo](https://sarthi-liart.vercel.app/)
+
+---
+
+### 🤖 NavSarthi — RAG-based AI Chatbot
+
+RAG chatbot with document ingestion, text chunking, embeddings, vector search and LLM-powered, context-grounded answers from a custom knowledge base.
+
+**Tech:** `Python` `RAG` `Embeddings` `Vector Search` `LLM`
+
+🔗 [Code](https://github.com/ayush1432220/NavSarthi-AI-Chatbot)
+
+---
+
 ### 🌍 Wanderlust
 
 A full-stack travel and accommodation platform featuring secure authentication, image uploads, property listings, booking functionality, responsive UI, and cloud media management.
 
 **Tech:** `React.js` `Node.js` `Express.js` `MongoDB` `Cloudinary`
+
+🔗 [Code](https://github.com/ayush1432220/Wonder)
 
 ---
 
@@ -103,6 +138,8 @@ AI-powered news platform that fetches real-time news and generates intelligent s
 
 **Tech:** `MERN` `Gemini API` `NewsAPI` `JWT`
 
+🔗 [Code](https://github.com/ayush1432220/AI-News-Summarizer)
+
 ---
 
 ### 🔒 Secure Disguised Messenger
@@ -111,6 +148,8 @@ Privacy-focused messaging application that hides encrypted messages inside study
 
 **Tech:** `React.js` `Node.js` `Encryption`
 
+🔗 [Live Demo](https://message-crypto.vercel.app/) · [Code](https://github.com/ayush1432220/MessageCrypto)
+
 ---
 
 ### 🌲 ForestAgent
@@ -118,6 +157,8 @@ Privacy-focused messaging application that hides encrypted messages inside study
 Satellite image comparison platform designed to detect and visualize deforestation patterns through side-by-side image analysis and interactive visualizations.
 
 **Tech:** `Next.js` `JavaScript` `Image Processing`
+
+🔗 [Live Demo](https://forest-agent.vercel.app/) · [Code](https://github.com/ayush1432220/ForestAgent)
 
 ---
 
